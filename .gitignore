@@ -1,0 +1,14 @@
+# Build artefacts
+**/dist/
+**/build/
+**/*.egg-info/
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+**/.mypy_cache/
+**/.ruff_cache/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
