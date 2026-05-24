@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — 2026-05-24
+
+### Fixed
+- `AuthGuard.proxy()` `ProxyResult.upstream_status` / `upstream_body` now reads from the PDP envelope `{ allow, decision, upstream: { status, body } }` instead of the top-level payload (which only carries `body` on legacy deny envelopes). Upstream body was always `None` on a successful proxy call. Falls back to the PDP HTTP status on deny envelopes so existing 403/5xx assertions keep working.
+
 ## 0.1.0 — 2026-05-23
 
 First PyPI release.
